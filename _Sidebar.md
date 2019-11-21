@@ -6,3 +6,4 @@
 * [Data visualiseren met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Data-visualiseren-met-D3)
 * [Bar-chart met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Bar-chart-met-D3)
 * [Update Bar-chart door een Donut-chart](https://github.com/MohamadAlGhorani/frontend-data/wiki/Update-Bar-chart-door-een-Donut-chart)
+* [Interactie vormen](https://github.com/MohamadAlGhorani/frontend-data/wiki/Interactie-vormen)
