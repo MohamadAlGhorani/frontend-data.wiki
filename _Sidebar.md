@@ -4,3 +4,4 @@
 * [Data opschonen](https://github.com/MohamadAlGhorani/frontend-data/wiki/Data-opschonen)
 * [Data ophalen en functional programming](https://github.com/MohamadAlGhorani/frontend-data/wiki/Data-ophalen-en-functional-programming)
 * [Data visualiseren met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Data-visualiseren-met-D3)
+* [Bar-chart met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Bar-chart-met-D3)
