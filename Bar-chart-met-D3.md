@@ -1,1 +1,78 @@
-Hello
+``` js
+function makeBarChart(data, n) {
+    console.log(data)
+
+    // define svg for barchart
+    const svg2 = d3.select("#dashboard").append("svg")
+        .attr("width", svgWidth)
+        .attr('height', svgHeight)
+        .attr("overflow", "visible")
+        .attr('class', 'bar-chart')
+
+    // genrate groups
+    const g = svg2.selectAll(".group-bar")
+        .data(data[n].continenten)
+        .enter().append('g')
+        .attr("class", "group-bar")
+
+    // make scale
+    const Yscale = d3.scaleLinear()
+        .domain([0, d3.max(data[n].continenten, d => d.aantalObjInGebied)])
+        .range([0, svgHeight])
+
+    // make bars
+    d3.select('.group-bar').selectAll('.bar')
+        .data(data[n].continenten)
+        .enter()
+    g.append('rect')
+        .attr('class', 'bar')
+        .style('fill', 'red')
+        .attr('x', 25)
+        .attr('y', function (d, i) {
+            return i * verticalBarSpace
+        })
+        .attr('height', barHeight)
+        .transition()
+        .ease(d3.easeLinear)
+        .duration(800)
+        .attr("width", d => Yscale(d.aantalObjInGebied) + 5)
+
+    //make tool tip with aantalopbjecten
+    d3.select('.group-bar').selectAll('.bar-text')
+        .data(data[n].continenten)
+        .enter()
+    g.append('text')
+        .attr('class', 'bar-text')
+        .text(d => d.aantalObjInGebied + " objecten")
+        .attr('y', function (d, i) {
+            return (i * verticalBarSpace) + barHeight / 2
+        })
+        .transition()
+        .ease(d3.easeLinear)
+        .duration(800)
+        .attr('x', d => Yscale(d.aantalObjInGebied) + 50)
+
+    // make labels
+    d3.select('.group-bar').selectAll('.bar-label')
+        .data(data[n].continenten)
+        .enter()
+    g.append('text')
+        .attr('class', 'bar-label')
+        .attr('text-anchor', "end")
+        .text(d => d.gebiedLabel)
+        .attr('x', 0)
+        .attr('y', function (d, i) {
+            return (i * verticalBarSpace) + barHeight / 2
+        })
+
+    // make dynamisch title
+    svg2.append('text')
+        .attr('class', 'bar-title')
+        .text(data[n].categoryLabel)
+        .attr('x', 25)
+        .attr('y', -30)
+        .style('font-size', '18')
+
+}
+
+```
