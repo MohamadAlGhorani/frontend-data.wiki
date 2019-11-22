@@ -1,3 +1,16 @@
+```js
+// define the margin and the width and height for the bar-chart
+const marginBarChart = {
+    top: 20,
+    right: 20,
+    bottom: 20,
+    left: 20
+}
+const svgHeight = 380 - marginBarChart.right - marginBarChart.left;
+const svgWidth = 500 - marginBarChart.top - marginBarChart.bottom;
+const verticalBarSpace = 50;
+const barHeight = 30;
+```
 ``` js
 function makeBarChart(data, n) {
     console.log(data)
