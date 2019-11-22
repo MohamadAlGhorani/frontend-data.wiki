@@ -88,6 +88,14 @@ function makePieChart(data) {
         .text(function (d) {
             return d.data.countObj;
         }); // data geven aan de text
+
+    // update bar-chart
+    d3.selectAll(".arc")
+        .on("click", function () {
+            //console.dir(this)
+            categorieNumber = this.__data__.index
+            updateBarChart(data, categorieNumber)
+        })
 }
 ```
 Om de animatie te laten werken moet ik eerst alle waardes op 0 zetten zodat de transition werkt.
