@@ -89,7 +89,7 @@ function makePieChart(data) {
             return d.data.countObj;
         }); // data geven aan de text
 
-    // update bar-chart
+    // update bar-chart door de index van de categorie te sturen van de geklikte arc (categorie) naar de functie updateBarChart.
     d3.selectAll(".arc")
         .on("click", function () {
             //console.dir(this)
