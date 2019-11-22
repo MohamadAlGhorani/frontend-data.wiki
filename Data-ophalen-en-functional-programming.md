@@ -66,6 +66,7 @@ runQuery(eindpoint, categorieQuery)
     .then(loopData)
     .then(prettyData => {
         makePieChart(prettyData)
+        makeBarChart()prettyData, 0)
     })
 ```
 Deze functie gaat per categorie een query uitvoeren om de continenten per categorie te krijgen. 
