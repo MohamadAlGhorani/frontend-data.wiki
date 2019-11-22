@@ -1,4 +1,4 @@
-```
+``` js
 function updateBarChart(data, n) {
 
     //console.log(data[n])
