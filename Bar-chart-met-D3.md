@@ -12,7 +12,7 @@ const svgWidth = 500 - marginBarChart.top - marginBarChart.bottom;
 const verticalBarSpace = 50;
 const barHeight = 30;
 ```
-Daarna heb ik een functie geschreven die de bar-chart maakt ```makeBarChart(data, n)``` deze functie krijgt twee parameters mee. data en n. n is de categorie index nummer in de array.
+Daarna heb ik een functie geschreven die de bar-chart maakt ```makeBarChart(data, n)``` deze functie krijgt twee parameters mee. ```data``` en ```n```. ```n``` is de categorie index nummer in de array.
 ``` js
 function makeBarChart(data, n) {
     console.log(data)
