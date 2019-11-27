@@ -1,4 +1,4 @@
-Eerst heb ik setup neer gezet global omdat ik het ga hergebruiken in de update functie.
+Eerst heb ik setup global neergezet omdat ik het ga hergebruiken in de update functie.
 ```js
 // define the margin and the width and height for the bar-chart
 const marginBarChart = {
