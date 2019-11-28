@@ -113,3 +113,4 @@ function makeBarChart(data, n) {
 }
 
 ```
+<img width="580" alt="Screenshot 2019-11-28 at 15 25 41" src="https://user-images.githubusercontent.com/45425087/69813857-5d675680-11f3-11ea-9d96-cab54db73c4a.png">
