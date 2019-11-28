@@ -18,7 +18,9 @@ function updateBarChart(data, n, color) {
         .domain([0, d3.max(data[0].continenten, d => d.aantalObjInGebied)])
         .range([0, svgHeight]);
 ```
-
+Hier onder update ik de bars en de labels en de tooltip 
+Eerst geef ik de nieuwe selectie mee en dan doe ik ```.enter()``` en ```.append()```. Om de nieuwe elementen aangemaakt te worden.
+Daarna maak ik gebruik van ```.merge()```. En dan doe ik ```.exit().remove()``` om de overgeblevene elementen verwijderd te worden.
 ``` js
     //update bars
     const bar = d3.selectAll(".bar").data(data[n].continenten);
@@ -84,6 +86,8 @@ function updateBarChart(data, n, color) {
 }
 ```
 ## Update donut-chart door de bar-chart 
+
+Om mijn donut-chart te updaten geef ik de nieuwe data mee aan de ```.pie()``` en dan selecteer ik de ```path``` die aangemaakt werden in de ```makePieChart()``` functie. en daarna geef ik de nieuwe data mee en ik maak geen gebruik van enter en exite en remove omdat de aantal categorie blijft hetzelfde altijd ze zijn 19 hoofd categorieën. en als er een nieuwe categorie wordt aangemaakt in de data wordt al aangemaakt in de makePieChar() functie. Daarom
 ```js
 // update pie-chart door de bar-chart
 function updatePieChart(data, continentNaam) {
