@@ -93,8 +93,10 @@ function makePieChart(data) {
     d3.selectAll(".arc")
         .on("click", function () {
             //console.dir(this)
-            categorieNumber = this.__data__.index
-            updateBarChart(data, categorieNumber)
+            const categroieColor = this.childNodes[0].style.fill;
+            const categorieNumber = this.__data__.index;
+            updateBarChart(data, categorieNumber, categroieColor);
+            resetPieChart(data);
         })
 }
 ```
