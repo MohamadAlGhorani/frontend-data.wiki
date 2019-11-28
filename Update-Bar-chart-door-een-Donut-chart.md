@@ -4,6 +4,8 @@ Er zijn nog andere manieren om update te doen. je hebt ```.merge()``` en ```.joi
 Wat ik gebruikt heb om mijn bar-chart te updaten is ```.merge()```.
 ```.merge()``` kijkt wat de huidige selectie is en wat de nieuwe selectie is en geeft je de resultaat. Deze principle wordt ook gebruikt met het code en branches zoals GitHub. Hieronder kun je zien hoe ik mijn bar-chart hebt laten aanpassen als de data wordt aangepast.
 
+## update bar-chart door donut-chart
+
 Eerst maak ik gebruik van de yScale van de grootste categorie. zodat het duidelijk wordt om te vergelijken tussen de categories.  
 ``` js
 function updateBarChart(data, n, color) {
@@ -78,4 +80,10 @@ function updateBarChart(data, n, color) {
         .select(".bar-title")
         .text("Categorie: " + data[n].categoryLabel);
 }
+```
+## update donut-chart door de bar-chart 
+```js
+```
+## reset donut-chart door de donut-chart zelf
+```js
 ```
