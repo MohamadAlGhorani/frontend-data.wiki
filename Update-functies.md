@@ -8,7 +8,7 @@ Wat ik gebruikt heb om mijn bar-chart te updaten is ```.merge()```.
 
 ## Update bar-chart door donut-chart
 
-Eerst maak ik gebruik van de ```Yscale```van de grootste categorie. zodat het duidelijk wordt om te vergelijken tussen de categories.  
+Eerst maak ik gebruik van de ```Yscale```van de grootste categorie. zodat het makkelijker wordt om te vergelijken tussen de categories.  
 ``` js
 function updateBarChart(data, n, color) {
     //console.log(data[n])
