@@ -87,7 +87,7 @@ Daarna maak ik gebruik van ```.merge()```. En dan doe ik ```.exit().remove()``` 
 ```
 ## Update donut-chart door de bar-chart 
 
-Om mijn donut-chart te updaten geef ik de nieuwe data mee aan de ```.pie()``` en dan selecteer ik de ```path``` die aangemaakt werden in de ```makePieChart()``` functie. en daarna geef ik de nieuwe data mee en ik maak geen gebruik van enter en exite en remove omdat de aantal categorie blijft hetzelfde altijd ze zijn 19 hoofd categorieën. en als er een nieuwe categorie wordt aangemaakt in de data wordt al aangemaakt in de makePieChar() functie. Daarom
+Om mijn donut-chart te updaten geef ik de nieuwe data mee aan de ```.pie()``` en dan selecteer ik de ```path``` die aangemaakt werden in de ```makePieChart()``` functie. en daarna geef ik de nieuwe data mee en ik maak geen gebruik van enter en exit en remove omdat de aantal categorie blijft hetzelfde altijd ze zijn 19 hoofd categorieën. En als er een nieuwe categorie wordt aangemaakt in de data wordt al aangemaakt in de makePieChar() functie. Daarom hoef ik geen ```.enter()``` en ```.exit().remove()```te doen omdat de selectie blijft hetzelfde maar de waarde wordt anders.
 ```js
 // update pie-chart door de bar-chart
 function updatePieChart(data, continentNaam) {
