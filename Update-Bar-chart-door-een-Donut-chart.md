@@ -1,10 +1,12 @@
+## Wat is update in D3
+
 Update selectie in D3 is een methode die je moet gebruiken om interactieve charts te maken die zich aanpassen als de data wordt aangepast.
 Er zijn veel verschillende manieren om update te doen. En elke manier hangt van het selectie af. Soms is de length van de huidige selectie is het zelfde van de oude selectie. Dan moet je alleen de nieuwe selectie geven aan de element. En soms wordt de nieuwe selectie groter dan de huidige selectie dus de length van de nieuwe selectie is meer dan de huidige dan moet er nieuwe elementen aangemaakt en dat kan door ```.enter()``` gedaan worden. Als je ```.enter()``` gebruikt dan moet je ook nieuwe elementen appenden zodat de nieuwe elementen aangemaakt worden in de svg van de chart ```.append('nieuwe element)```. Maar soms heb je nieuwe selectie die minder dan de huidige selectie dan moet je ```.exit().remove()``` gebruiken. ```.exit().remove()``` zorgen voor dat als de selectie minder is de elementen die overgebleven zijn, verwijderd worden.
 Er zijn nog andere manieren om update te doen. je hebt ```.merge()``` en ```.join()```.
 Wat ik gebruikt heb om mijn bar-chart te updaten is ```.merge()```.
 ```.merge()``` kijkt wat de huidige selectie is en wat de nieuwe selectie is en geeft je de resultaat. Deze principle wordt ook gebruikt met het code en branches zoals GitHub. Hieronder kun je zien hoe ik mijn bar-chart hebt laten aanpassen als de data wordt aangepast.
 
-## update bar-chart door donut-chart
+## Update bar-chart door donut-chart
 
 Eerst maak ik gebruik van de yScale van de grootste categorie. zodat het duidelijk wordt om te vergelijken tussen de categories.  
 ``` js
@@ -81,9 +83,9 @@ function updateBarChart(data, n, color) {
         .text("Categorie: " + data[n].categoryLabel);
 }
 ```
-## update donut-chart door de bar-chart 
+## Update donut-chart door de bar-chart 
 ```js
 ```
-## reset donut-chart door de donut-chart zelf
+## Reset donut-chart door de donut-chart zelf
 ```js
 ```
