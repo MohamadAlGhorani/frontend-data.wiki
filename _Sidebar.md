@@ -6,4 +6,4 @@
 * [Data visualiseren met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Data-visualiseren-met-D3)
 * [Bar-chart met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Bar-chart-met-D3)
 * [Update functies](https://github.com/MohamadAlGhorani/frontend-data/wiki/Update-functies)
-* [Reflectie op D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Reflectie-op-D3)
+* [D3 reflectie](https://github.com/MohamadAlGhorani/frontend-data/wiki/D3-reflectie)
