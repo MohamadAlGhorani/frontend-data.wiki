@@ -152,9 +152,9 @@ function updatePieChart(data, continentNaam) {
 ```
 ## Reset donut-chart door de donut-chart zelf
 
-Om het totaal terug te laten zien heb ik deze functie geschreven dat als de gebruiker al heeft gefilterd op een continent in een categorie daarna heeft de gebruiker nog een andere categorie geselecteerd dan moet het totaal in de donut-chart weer laten zien daarom heb ik deze functie geschreven die zorgt dat alles gereset wordt.
+Als de gebruiker al heeft gefilterd op een continent in een categorie daarna heeft de gebruiker nog een andere categorie geselecteerd dan moet het totaal in de donut-chart weer laten zien. Daarom heb ik deze functie geschreven die zorgt dat alles gereset wordt.
 
-Eerst geef ik de data mee aan de ```.pie()``` en dan update ik de ```"path"``` en de andere elementen zoals de title en de labels en de aantal objecten. 
+Eerst geef ik de data mee aan de ```.pie()``` en dan update ik de ```"path"``` en de andere elementen zoals de title, labels en de aantal objecten. 
 ```js
 // reset pie-cahrt en show the totaal.
 function resetPieChart(data) {
