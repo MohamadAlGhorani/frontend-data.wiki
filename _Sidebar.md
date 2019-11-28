@@ -5,7 +5,7 @@
 * [Data ophalen en functional programming](https://github.com/MohamadAlGhorani/frontend-data/wiki/Data-ophalen-en-functional-programming)
 * [Data visualiseren met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Data-visualiseren-met-D3)
 * [Bar-chart met D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Bar-chart-met-D3)
-* [Update Bar-chart door een Donut-chart](https://github.com/MohamadAlGhorani/frontend-data/wiki/Update-Bar-chart-door-een-Donut-chart)
+* [Update functies](https://github.com/MohamadAlGhorani/frontend-data/wiki/Update-functies)
 * [Update donut-chart door de bar-chart](https://github.com/MohamadAlGhorani/frontend-data/wiki/Update-donut-chart-door-de-bar-chart)
 * [Interactie vormen](https://github.com/MohamadAlGhorani/frontend-data/wiki/Interactie-vormen)
 * [Reflectie op D3](https://github.com/MohamadAlGhorani/frontend-data/wiki/Reflectie-op-D3)
