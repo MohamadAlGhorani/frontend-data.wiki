@@ -3,7 +3,8 @@ Er zijn veel verschillende manieren om update te doen. En elke manier hangt van 
 Er zijn nog andere manieren om update te doen. je hebt ```.merge()``` en ```.join()```.
 Wat ik gebruikt heb om mijn bar-chart te updaten is ```.merge()```.
 ```.merge()``` kijkt wat de huidige selectie is en wat de nieuwe selectie is en geeft je de resultaat. Deze principle wordt ook gebruikt met het code en branches zoals GitHub. Hieronder kun je zien hoe ik mijn bar-chart hebt laten aanpassen als de data wordt aangepast.
- 
+
+Eerst maak ik gebruik van de yScale van de grootste categorie. zodat het duidelijk wordt om te vergelijken tussen de categories.  
 ``` js
 function updateBarChart(data, n, color) {
     //console.log(data[n])
@@ -12,7 +13,9 @@ function updateBarChart(data, n, color) {
         .scaleLinear()
         .domain([0, d3.max(data[0].continenten, d => d.aantalObjInGebied)])
         .range([0, svgHeight]);
+```
 
+``` js
     //update bars
     const bar = d3.selectAll(".bar").data(data[n].continenten);
 
