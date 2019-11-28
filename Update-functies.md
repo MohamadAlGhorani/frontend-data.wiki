@@ -191,3 +191,4 @@ function resetPieChart(data) {
     });
 }
 ```
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/45425087/69814194-f5fdd680-11f3-11ea-820b-df50605e9624.gif)
