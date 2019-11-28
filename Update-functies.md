@@ -20,7 +20,7 @@ function updateBarChart(data, n, color) {
 ```
 Hier onder update ik de bars en de labels en de tooltip 
 Eerst geef ik de nieuwe selectie mee en dan doe ik ```.enter()``` en ```.append()```. Om de nieuwe elementen aangemaakt te worden.
-Daarna maak ik gebruik van ```.merge()```. En dan doe ik ```.exit().remove()``` om de overgeblevene elementen verwijderd te worden.
+Daarna maak ik gebruik van ```.merge()``` op de elementen die geüpdatet moeten worden. En dan doe ik ```.exit().remove()``` om de overgeblevene elementen te verwijderen.
 ``` js
     //update bars
     const bar = d3.selectAll(".bar").data(data[n].continenten);
