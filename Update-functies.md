@@ -88,7 +88,7 @@ Daarna maak ik gebruik van ```.merge()``` op de elementen die geüpdatet moeten 
         .text("Categorie: " + data[n].categoryLabel);
 }
 ```
-![ezgif com-video-to-gif](https://user-images.githubusercontent.com/45425087/69814194-f5fdd680-11f3-11ea-820b-df50605e9624.gif)
+[![Image from Gyazo](https://i.gyazo.com/3b9895e2206921daabecbd173ac03ca2.gif)](https://gyazo.com/3b9895e2206921daabecbd173ac03ca2)
 ## Update donut-chart door de bar-chart 
 
 Om mijn donut-chart te updaten geef ik de nieuwe data mee aan de ```.pie()``` en dan selecteer ik de ```path``` die aangemaakt werden in de ```makePieChart()``` functie. en daarna geef ik de nieuwe data mee en ik maak geen gebruik van enter en exit en remove omdat de aantal categorie blijft hetzelfde altijd ze zijn 19 hoofd categorieën. En als er een nieuwe categorie wordt aangemaakt in de data wordt al aangemaakt in de makePieChar() functie. Daarom hoef ik geen ```.enter()``` en ```.exit().remove()```te doen omdat de selectie blijft hetzelfde maar de waarde wordt anders.
@@ -154,7 +154,7 @@ function updatePieChart(data, continentNaam) {
     });
 }
 ```
-![ezgif com-video-to-gif](https://user-images.githubusercontent.com/45425087/69814194-f5fdd680-11f3-11ea-820b-df50605e9624.gif)
+[![Image from Gyazo](https://i.gyazo.com/3b9895e2206921daabecbd173ac03ca2.gif)](https://gyazo.com/3b9895e2206921daabecbd173ac03ca2)
 ## Reset donut-chart door de donut-chart zelf
 
 Als de gebruiker al heeft gefilterd op een continent in een categorie daarna heeft de gebruiker nog een andere categorie geselecteerd dan moet het totaal in de donut-chart weer laten zien. Daarom heb ik deze functie geschreven die zorgt dat alles gereset wordt.
@@ -196,4 +196,4 @@ function resetPieChart(data) {
     });
 }
 ```
-![ezgif com-video-to-gif](https://user-images.githubusercontent.com/45425087/69814194-f5fdd680-11f3-11ea-820b-df50605e9624.gif)
+[![Image from Gyazo](https://i.gyazo.com/3b9895e2206921daabecbd173ac03ca2.gif)](https://gyazo.com/3b9895e2206921daabecbd173ac03ca2)
